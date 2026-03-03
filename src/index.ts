@@ -53,7 +53,7 @@ class NotFoundError extends HttpError {
 
 
 const migrationClient = postgres(baseConfig.db.url, { max: 1 });
-await migrate(drizzle(migrationClient), baseConfig.db.migrationConfig);
+//await migrate(drizzle(migrationClient), baseConfig.db.migrationConfig);
 
 const client = postgres(baseConfig.db.url);
 export const db = drizzle(client);
